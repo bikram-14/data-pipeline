@@ -16,7 +16,7 @@ log = get_logger("gold_daily_sales")
 spark = get_spark()
 
 silver = spark.read.parquet(f"{get_path('silver')}/orders")
-gold = daily_sales(silver)
+gold = daily_sales(silver-process-dev2)
 gold.write.mode("overwrite").parquet(f"{get_path('gold')}/daily_sales")
 gold.show()
 log.info("gold daily_sales: %s rows", gold.count())
