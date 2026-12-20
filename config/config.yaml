@@ -1,0 +1,10 @@
+app_name: sales_pipeline
+
+paths:
+  raw: data/raw
+  bronze: data/bronze
+  silver: data/silver
+  gold: data/gold
+
+database:
+  name: sales_db
