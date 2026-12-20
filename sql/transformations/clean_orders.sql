@@ -4,7 +4,6 @@ DROP TABLE IF EXISTS silver_orders;
 
 CREATE TABLE silver_orders AS
 SELECT DISTINCT
-    order_id,
     customer_id,
     product,
     quantity,
