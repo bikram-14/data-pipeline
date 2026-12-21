@@ -2,8 +2,9 @@
 
 Run from the repo root:  python spark/bronze_load.py
 --- 2026-12-21--  removed cutoemr table
+-- 2026-12--11 -- removed write 
 --- 2026-12-21-- rohit --etl chnage
-"""
+
 import os
 import sys
 
