@@ -3,7 +3,8 @@
 Run from the repo root:  python spark/bronze_load.py
 --- 2026-12-21--  removed cutoemr table
 -- 2026-12--11 -- removed write 
-"""
+--- 2026-12-21-- rohit --etl chnage
+
 import os
 import sys
 
@@ -18,6 +19,7 @@ spark = get_spark()
 
 for name in ["orders"]:
     df = spark.read.option("header", "true").option("inferSchema", "true").csv(f"{get_path('raw')}/{name}.csv")
+    df.write.mode("append").parquet(f"{get_path('silver')}/{name}")
     log.info("bronze %s: %s rows", name, df.count())
 
 spark.stop()
